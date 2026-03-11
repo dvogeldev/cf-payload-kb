@@ -1,0 +1,307 @@
+{
+  "name": "payload-cloudflare-knowledge-base",
+  "version": "1.0.0",
+  "description": "Modular LLM knowledge base for PayloadCMS 3.0+ on Cloudflare",
+  "lastUpdated": "2026-03-10",
+  "stack": {
+    "cms": "PayloadCMS 3.0+",
+    "framework": "Next.js 14/15 (App Router)",
+    "platform": "Cloudflare Pages",
+    "database": "Cloudflare D1 (SQLite)",
+    "storage": "Cloudflare R2",
+    "language": "TypeScript (Strict)",
+    "styling": "Tailwind CSS",
+    "packageManager": "pnpm"
+  },
+  "categories": [
+    {
+      "id": "core",
+      "name": "Core Essentials",
+      "description": "Foundational concepts - start here",
+      "skills": [
+        {
+          "id": "core/payload-fundamentals",
+          "path": "core/payload-fundamentals.md",
+          "title": "PayloadCMS Fundamentals",
+          "difficulty": "beginner",
+          "tags": ["payload", "core", "essential"],
+          "dependencies": []
+        },
+        {
+          "id": "core/cloudflare-essentials",
+          "path": "core/cloudflare-essentials.md",
+          "title": "Cloudflare Essentials",
+          "difficulty": "beginner",
+          "tags": ["cloudflare", "core", "essential"],
+          "dependencies": []
+        },
+        {
+          "id": "core/nextjs-app-router",
+          "path": "core/nextjs-app-router.md",
+          "title": "Next.js App Router",
+          "difficulty": "beginner",
+          "tags": ["nextjs", "core", "essential"],
+          "dependencies": []
+        }
+      ]
+    },
+    {
+      "id": "payload",
+      "name": "PayloadCMS",
+      "description": "Payload CMS specific modules",
+      "skills": [
+        {
+          "id": "payload/collections",
+          "path": "payload/collections.md",
+          "title": "Collections",
+          "difficulty": "intermediate",
+          "tags": ["payload", "collections", "schema"],
+          "dependencies": ["core/payload-fundamentals"]
+        },
+        {
+          "id": "payload/globals",
+          "path": "payload/globals.md",
+          "title": "Globals",
+          "difficulty": "beginner",
+          "tags": ["payload", "globals", "settings"],
+          "dependencies": ["core/payload-fundamentals"]
+        },
+        {
+          "id": "payload/hooks",
+          "path": "payload/hooks.md",
+          "title": "Hooks",
+          "difficulty": "intermediate",
+          "tags": ["payload", "hooks", "lifecycle"],
+          "dependencies": ["core/payload-fundamentals"]
+        },
+        {
+          "id": "payload/access-control",
+          "path": "payload/access-control.md",
+          "title": "Access Control",
+          "difficulty": "intermediate",
+          "tags": ["payload", "security", "access-control", "rbac"],
+          "dependencies": ["core/payload-fundamentals"]
+        },
+        {
+          "id": "payload/admin-ui",
+          "path": "payload/admin-ui.md",
+          "title": "Admin UI Customization",
+          "difficulty": "advanced",
+          "tags": ["payload", "admin", "components", "ui"],
+          "dependencies": ["core/payload-fundamentals", "core/nextjs-app-router"]
+        }
+      ]
+    },
+    {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "description": "Cloudflare platform modules",
+      "skills": [
+        {
+          "id": "cloudflare/d1-database",
+          "path": "cloudflare/d1-database.md",
+          "title": "D1 Database",
+          "difficulty": "intermediate",
+          "tags": ["cloudflare", "d1", "database", "sqlite"],
+          "dependencies": ["core/cloudflare-essentials"]
+        },
+        {
+          "id": "cloudflare/r2-storage",
+          "path": "cloudflare/r2-storage.md",
+          "title": "R2 Storage",
+          "difficulty": "intermediate",
+          "tags": ["cloudflare", "r2", "storage", "media"],
+          "dependencies": ["core/cloudflare-essentials"]
+        },
+        {
+          "id": "cloudflare/workers-constraints",
+          "path": "cloudflare/workers-constraints.md",
+          "title": "Workers Constraints",
+          "difficulty": "intermediate",
+          "tags": ["cloudflare", "workers", "edge", "limitations"],
+          "dependencies": ["core/cloudflare-essentials"]
+        },
+        {
+          "id": "cloudflare/bindings",
+          "path": "cloudflare/bindings.md",
+          "title": "Bindings",
+          "difficulty": "intermediate",
+          "tags": ["cloudflare", "bindings", "d1", "r2", "kv"],
+          "dependencies": ["core/cloudflare-essentials"]
+        }
+      ]
+    },
+    {
+      "id": "nextjs",
+      "name": "Next.js",
+      "description": "Next.js App Router modules",
+      "skills": [
+        {
+          "id": "nextjs/server-components",
+          "path": "nextjs/server-components.md",
+          "title": "Server Components",
+          "difficulty": "intermediate",
+          "tags": ["nextjs", "rsc", "server-components"],
+          "dependencies": ["core/nextjs-app-router"]
+        },
+        {
+          "id": "nextjs/server-actions",
+          "path": "nextjs/server-actions.md",
+          "title": "Server Actions",
+          "difficulty": "intermediate",
+          "tags": ["nextjs", "server-actions", "forms"],
+          "dependencies": ["core/nextjs-app-router"]
+        },
+        {
+          "id": "nextjs/caching",
+          "path": "nextjs/caching.md",
+          "title": "Caching",
+          "difficulty": "advanced",
+          "tags": ["nextjs", "caching", "cloudflare", "performance"],
+          "dependencies": ["core/nextjs-app-router", "core/cloudflare-essentials"]
+        },
+        {
+          "id": "nextjs/routing",
+          "path": "nextjs/routing.md",
+          "title": "Routing",
+          "difficulty": "intermediate",
+          "tags": ["nextjs", "routing", "app-router"],
+          "dependencies": ["core/nextjs-app-router"]
+        }
+      ]
+    },
+    {
+      "id": "patterns",
+      "name": "Patterns",
+      "description": "Integration and best practice patterns",
+      "skills": [
+        {
+          "id": "patterns/revalidation",
+          "path": "patterns/revalidation.md",
+          "title": "Revalidation Patterns",
+          "difficulty": "advanced",
+          "tags": ["patterns", "caching", "revalidation", "cloudflare"],
+          "dependencies": ["nextjs/caching", "payload/hooks"]
+        },
+        {
+          "id": "patterns/integration",
+          "path": "patterns/integration.md",
+          "title": "Integration Patterns",
+          "difficulty": "advanced",
+          "tags": ["patterns", "integration", "payload", "cloudflare", "nextjs"],
+          "dependencies": ["core/payload-fundamentals", "core/cloudflare-essentials"]
+        },
+        {
+          "id": "patterns/typescript",
+          "path": "patterns/typescript.md",
+          "title": "TypeScript Best Practices",
+          "difficulty": "intermediate",
+          "tags": ["typescript", "patterns", "types"],
+          "dependencies": ["core/payload-fundamentals"]
+        }
+      ]
+    },
+    {
+      "id": "troubleshooting",
+      "name": "Troubleshooting",
+      "description": "Error resolution guides",
+      "skills": [
+        {
+          "id": "troubleshooting/cloudflare-errors",
+          "path": "troubleshooting/cloudflare-errors.md",
+          "title": "Cloudflare Errors",
+          "difficulty": "advanced",
+          "tags": ["troubleshooting", "cloudflare", "errors", "debugging"],
+          "dependencies": ["cloudflare/workers-constraints"]
+        },
+        {
+          "id": "troubleshooting/payload-errors",
+          "path": "troubleshooting/payload-errors.md",
+          "title": "Payload Errors",
+          "difficulty": "advanced",
+          "tags": ["troubleshooting", "payload", "errors", "debugging"],
+          "dependencies": ["core/payload-fundamentals"]
+        },
+        {
+          "id": "troubleshooting/hook-loops",
+          "path": "troubleshooting/hook-loops.md",
+          "title": "Hook Loops",
+          "difficulty": "intermediate",
+          "tags": ["troubleshooting", "hooks", "recursion", "debugging"],
+          "dependencies": ["payload/hooks"]
+        }
+      ]
+    },
+    {
+      "id": "templates",
+      "name": "Templates",
+      "description": "Code boilerplate and snippets",
+      "skills": [
+        {
+          "id": "templates/collection",
+          "path": "templates/collection-template.md",
+          "title": "Collection Template",
+          "difficulty": "beginner",
+          "tags": ["templates", "payload", "collection"],
+          "dependencies": ["payload/collections"]
+        },
+        {
+          "id": "templates/hook",
+          "path": "templates/hook-template.md",
+          "title": "Hook Template",
+          "difficulty": "intermediate",
+          "tags": ["templates", "payload", "hooks"],
+          "dependencies": ["payload/hooks"]
+        },
+        {
+          "id": "templates/access",
+          "path": "templates/access-template.md",
+          "title": "Access Control Template",
+          "difficulty": "intermediate",
+          "tags": ["templates", "payload", "access-control"],
+          "dependencies": ["payload/access-control"]
+        },
+        {
+          "id": "templates/api-route",
+          "path": "templates/api-route-template.md",
+          "title": "API Route Template",
+          "difficulty": "intermediate",
+          "tags": ["templates", "nextjs", "api"],
+          "dependencies": ["nextjs/routing"]
+        },
+        {
+          "id": "templates/server-action",
+          "path": "templates/server-action-template.md",
+          "title": "Server Action Template",
+          "difficulty": "intermediate",
+          "tags": ["templates", "nextjs", "server-actions"],
+          "dependencies": ["nextjs/server-actions"]
+        }
+      ]
+    }
+  ],
+  "totalSkills": 24,
+  "recommendations": {
+    "newProject": [
+      "core/payload-fundamentals",
+      "core/cloudflare-essentials",
+      "core/nextjs-app-router",
+      "patterns/integration"
+    ],
+    "addingCollections": [
+      "payload/collections",
+      "payload/hooks",
+      "templates/collection"
+    ],
+    "settingUpCaching": [
+      "nextjs/caching",
+      "patterns/revalidation",
+      "payload/hooks"
+    ],
+    "debugging": [
+      "troubleshooting/cloudflare-errors",
+      "troubleshooting/payload-errors",
+      "troubleshooting/hook-loops"
+    ]
+  }
+}
